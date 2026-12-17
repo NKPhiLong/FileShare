@@ -4,6 +4,14 @@
 
 Dự án gồm một **server đa luồng** và một **client dòng lệnh**, đều viết bằng C thuần trên POSIX socket. Hai bên giao tiếp bằng giao thức tự thiết kế **FileShare/1.0** trên TCP.
 
+## Nhóm thực hiện
+
+| Thành viên | MSSV | Phụ trách | Tiêu chí (theo thang điểm của đề) | Điểm |
+|---|---|---|---|---:|
+| Nguỵ Khắc Phi Long | 20210966 | Quản lý file và thư mục: liệt kê thư mục, upload/download, file lớn (tạm dừng, tiếp tục, SHA-256), thao tác file, thao tác thư mục | 13–17 | 11 |
+| Nguyễn Đăng Khánh | 202416948 | Quản lý nhóm: tạo nhóm, liệt kê nhóm và thành viên, xin vào nhóm và phê duyệt, mời và phê duyệt, rời nhóm, xóa thành viên | 6–12 | 9 |
+| Vũ Ngọc Dương | 202416904 | Mạng lõi và tài khoản: truyền dòng (frame TLV), vào/ra socket trên server, đăng ký, đăng nhập và phiên, kiểm soát quyền, ghi log | 1–5, 18 | 10 |
+
 ## Tính năng
 
 - **Tài khoản:**
