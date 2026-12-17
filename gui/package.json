@@ -1,0 +1,26 @@
+{
+  "name": "fileshare-gui",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=3100",
+    "build": "vite build",
+    "lint": "tsc --noEmit",
+    "gateway": "python3 gateway.py"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "4.3.3",
+    "@vitejs/plugin-react": "6.1.1",
+    "lucide-react": "0.546.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "vite": "8.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2"
+  }
+}

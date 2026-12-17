@@ -1,0 +1,19 @@
+# Bản build C
+fs_server
+fs_client
+*.o
+*.dSYM/
+
+# Sinh ra khi chạy kiểm thử / demo
+tests/.work/
+tests/last_run_server.log
+data/
+*.part
+
+# Giao diện web (gui/dist được giữ lại để chạy không cần Node.js)
+gui/node_modules/
+
+# Khác
+__pycache__/
+*.pyc
+.DS_Store

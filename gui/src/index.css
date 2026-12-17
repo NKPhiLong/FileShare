@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter Tight', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #231b15;
+    background-color: #f9f6f0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
+  }
+}
+
+/* ==========================================================================
+   WORKSPACE BUTTON STYLES (Fix color bleed / loang màu in workspace)
+   ========================================================================== */
+.workspace-primary-btn {
+  background-color: #c25e3e !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  border: 1px solid #a3482b !important;
+  box-shadow: 0 1px 3px rgba(194, 94, 62, 0.25) !important;
+  font-weight: 700 !important;
+}
+
+.workspace-primary-btn:hover {
+  background-color: #a84a2c !important;
+  background-image: none !important;
+  border-color: #8c381e !important;
+  box-shadow: 0 2px 8px rgba(194, 94, 62, 0.35) !important;
+}
+
+.workspace-primary-btn:active {
+  background-color: #963e22 !important;
+  transform: scale(0.98);
+}
+
+/* Custom technical scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1aa;
+}
+
+/* Hide spin buttons / stepper arrows in input[type="number"] */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
